@@ -16,11 +16,11 @@
     </header>
     <h1 id="title">Welcome, Log in.</h1>
     <hr>
-    <form method="post">
+    <form method="post" action="index.html">
         <label for="login-Email"> Email </label>
         <input id="login-Email" name="Email" type="email" required/>
         <label for="login-Password"> Password </label>
-        <input id="login-Password" name="Password" type="password"/>
+        <input id="login-Password" name="Password" type="password" minlength="8"/>
         <button type="submit"> Submit </button>
         <button type="reset"> Reset </button>
     </form>

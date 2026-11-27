@@ -3,10 +3,43 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Voltix</title>
+    <link rel="stylesheet" href="gallery.css">
+    <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script>
 </head>
 <body>
-    <h1>rgfveqad</h1>
+    <header>
+        <ul>
+            <li>
+                <a href="about.html">About us</a>
+            </li>
+            <li>
+                <a href="contact.html">Contact us</a>
+            </li>
+            <li>
+                <a href="index.html">Home psge</a>
+            </li>
+        </ul>
+    </header>
+    <h1>Lets Know More</h1>
     
+    <h2>ESP32</h2>
+    <hr>
+    <main class="stage">
+        <model-viewer
+        id="viwer"
+        src=" esp32 c3 supermini.glb"
+        alt="3D Electronic Component"
+        camera-controls
+        auto-rotate
+        shadow-intensity="1">
+    </model-viewer>
+    </main>
+
+
+
+
+
+
 </body>
 </html>

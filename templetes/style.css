@@ -15,7 +15,7 @@
     --accent-light: #7dd3fc;
     --border-subtle: rgba(148, 163, 184, 0.16);
     --border-input: rgba(148, 163, 184, 0.25);
-    --ease-smooth: cubic-bezeir(0.22, 1, 0.36, 1);
+    --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 body{
@@ -30,7 +30,7 @@ body{
     flex-direction: column;
 }
 
-/*login page*/
+/*Login page*/
  .loginh1{
     position: sticky;
     top: 0;
@@ -129,7 +129,8 @@ body{
  }
 
  input[type="email"],
- input[type="password"]{
+ input[type="password"],
+ input[type="text"]{
     width: 100%;
     padding: 12px 15px;
     border-radius: 10px;
@@ -144,13 +145,15 @@ body{
 }
 
  input[type="email"]:hover,
- input[type="password"]:hover{
+ input[type="password"]:hover,
+ input[type="text"]:hover{
     border-color: rgba(148, 163, 184, 0.45);
     background: rgba(11, 17, 30, 0.95);
 }
 
  input[type="email"]:focus,
- input[type="password"]:focus{
+ input[type="password"]:focus,
+ input[type="text"]:focus{
     background: #070A11;
     border-color: var(--accent);
     box-shadow: 
@@ -225,3 +228,7 @@ footer{
     font-size: 0.88rem;
     margin-bottom: 32px;
 }
+
+
+/*Sign in page*/
+
