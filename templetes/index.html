@@ -8,22 +8,25 @@
     <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script>
 </head>
 <body>
-    <header>
+    <header class="top-bar">
         <ul>
             <li>
-                <a href="about.html">About us</a>
+                <a href="about.html" class="nav-btn">About us</a>
             </li>
             <li>
-                <a href="contact.html">Contact us</a>
+                <a href="contact.html" class="nav-btn">Contact us</a>
             </li>
             <li>
-                <a href="index.html">Home psge</a>
+                <a href="index.html" class="nav-btn">Home psge</a>
             </li>
         </ul>
+        <div>
+            <a href="login.html" class="nav-btn">Log in</a>
+        </div>
     </header>
     <h1>Lets Know More</h1>
     
-    <h2>ESP32</h2>
+    <h2 class="component-name">ESP32-C3 SuperMini</h2>
     <hr>
     <main class="stage">
         <model-viewer
@@ -32,14 +35,21 @@
         alt="3D Electronic Component"
         camera-controls
         auto-rotate
-        shadow-intensity="1">
+        shadow-intensity="0">
     </model-viewer>
+    <aside id="info-panel" class="info-panel hidden">
+        <h2 id="pin-title"></h2>
+        <p id="pin-desc"></p>
+        <button id="close-panel" type="button" class="close-btn">Close</button>
+    </aside>
     </main>
 
-
-
-
-
+    <nav clsee="bottom-arc" aria-label="Swip between Component">
+        <button id="prev-btn" type="button" class="arc-btn">Previous</button>
+        <span id="counter" class="counter">1/9</span>
+        <button id="next-btn " type="button" class="arc-btn">Next</button>
+    </nav>
+    <script src="gallery.js"></script>
 
 </body>
 </html>
