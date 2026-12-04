@@ -85,7 +85,7 @@ const pinDesc = document.getElementById("pin-desc");
 const closePanel = document.getElementById("close-panel");
 
 function loadComponant(index){
-    const item = componants[index];
+    const item = components[index];
     titleEl.textContent = item.name;
     counterEl.textContent = `${index + 1} / ${components.length}`;
     viewer.setAttribute ("src", item.file);
@@ -113,12 +113,12 @@ function loadComponant(index){
 
 prevBtn.addEventListener("click", () => {
     currentIndex = (currentIndex - 1 + components.length) % components.length;
-    loadComponant = (currentIndex);
+    loadComponant(currentIndex);
 });
 
 nextBtn.addEventListener("click", () => {
     currentIndex = (currentIndex + 1) % components.length;
-    loadComponant = (currentIndex);
+    loadComponant(currentIndex);
 });
 
 closePanel.addEventListener("click", () => {

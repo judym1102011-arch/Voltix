@@ -1,37 +1,29 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Voltix</title>
-    <link rel="stylesheet" href="gallery.css">
-    <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Voltix — 3D Electronics</title>
+  <link rel="stylesheet" href="gallery.css" />
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script>
 </head>
 <body>
     <header class="top-bar">
-        <ul>
-            <li>
-                <a href="about.html" class="nav-btn">About us</a>
-            </li>
-            <li>
-                <a href="contact.html" class="nav-btn">Contact us</a>
-            </li>
-            <li>
-                <a href="index.html" class="nav-btn">Home psge</a>
-            </li>
-        </ul>
-        <div>
+        <h1 id="component-name">ESP32-C3 SuperMini</h1>
+        <div class="top-actions">
+            <a href="index.html" class="nav-btn">Home page</a>
+            <a href="about.html" class="nav-btn">About us</a>
+            <a href="contact.html" class="nav-btn">Contact us</a>
             <a href="login.html" class="nav-btn">Log in</a>
         </div>
     </header>
-    <h1>Lets Know More</h1>
     
-    <h2 class="component-name">ESP32-C3 SuperMini</h2>
-    <hr>
+    <h2 id="component-name">ESP32-C3 SuperMini</h2>
+
     <main class="stage">
         <model-viewer
-        id="viwer"
-        src=" esp32 c3 supermini.glb"
+        id="viewer"
+        src="esp32-c3-supermini.glb"
         alt="3D Electronic Component"
         camera-controls
         auto-rotate
@@ -44,10 +36,10 @@
     </aside>
     </main>
 
-    <nav clsee="bottom-arc" aria-label="Swip between Component">
+    <nav class="bottom-arc" aria-label="Swip between Component">
         <button id="prev-btn" type="button" class="arc-btn">Previous</button>
         <span id="counter" class="counter">1/9</span>
-        <button id="next-btn " type="button" class="arc-btn">Next</button>
+        <button id="next-btn" type="button" class="arc-btn">Next</button>
     </nav>
     <script src="gallery.js"></script>
 
